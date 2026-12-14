@@ -22,6 +22,7 @@ in the cache.
 | Prelude `List/map` | `dd845ffb4568d40327f2a817eb42d1c6138b929ca758d50bc33112ef3c885680` |
 | dhall-kubernetes `1.35/package.dhall` | `2086df2178fdb83a08bd4ca89c951f12e4ce16d3cc1441005fcda943a028bb8c` |
 | nix-container-lib `dhall/prelude.dhall` at `8f8be62` | `d55d44ffcfdd976aa315867138121ecf13ee1d83b7109cf27e2739881de73052` |
+| nix-container-lib `dhall/prelude.dhall` at `2e44c14` | `ea90f481013426edc3097ccf7b7d748c79c1bb5c3053e9ff78bb1b4da9592a1b` |
 
 Checked when this was made: `dhall hash --file` of each tree's file gives its hash, with no cache; each file in
 `cache/dhall/` is named `1220` and the sha256 of its own bytes; and with `XDG_CACHE_HOME` at `cache/`, Dhall resolves
